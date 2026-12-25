@@ -9,8 +9,8 @@ const api = axios.create({
   // baseURL: "http://192.168.1.24:7860/",
   // baseURL: "http://10.63.249.230:7860/",
   // baseURL: "http://192.168.1.19:7860/",
-  // baseURL: "https://api.jaintradelinks.in/",
-  baseURL: "http://localhost:7860/",
+  baseURL: "https://api.jaintradelinks.in/",
+  // baseURL: "http://localhost:7860/",
   headers: {
     "Content-Type": "application/json",
   },
